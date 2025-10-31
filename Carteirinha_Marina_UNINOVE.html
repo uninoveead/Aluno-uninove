@@ -1,0 +1,104 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Carteirinha - Marina Sena Nascimento</title>
+  <style>
+    :root{ --blue:#002b7f; --card-bg:#ffffff; --muted:#555; --maxw:720px; }
+    body{
+      margin:0;
+      font-family: "Segoe UI", Roboto, Arial, sans-serif;
+      background: #f4f6fb;
+      color:#111;
+      display:flex;
+      align-items:center;
+      justify-content:center;
+      padding:24px;
+    }
+    .wrap{
+      width:100%;
+      max-width:var(--maxw);
+      background:var(--card-bg);
+      border-radius:12px;
+      box-shadow:0 8px 30px rgba(10,20,40,0.08);
+      padding:22px;
+      border: 1px solid rgba(0,43,127,0.06);
+    }
+    header{ display:flex; align-items:center; gap:16px; }
+    .logo{
+      width:150px; height:auto; display:flex; align-items:center; justify-content:center;
+    }
+    .logo img{ width:100%; height:auto; }
+    h2{ margin:0; color:var(--blue); font-size:20px; }
+    .meta{ margin-top:6px; color:var(--muted); font-size:14px; }
+    table{ width:100%; margin-top:14px; border-collapse:collapse; font-size:15px; }
+    td{ padding:8px 6px; vertical-align:top; }
+    td.label{ width:200px; font-weight:700; color:#000; }
+    tr.sep td{ padding:6px 0; border-bottom:1px solid rgba(0,43,127,0.08); }
+    .status{ font-weight:700; color:green; }
+    .small{ font-size:13px; color:var(--muted); }
+    @media(max-width:520px){
+      .logo{ width:120px; }
+      td.label{ width:140px; font-size:14px; }
+    }
+  </style>
+</head>
+<body>
+  <div class="wrap" role="main" aria-labelledby="titulo">
+    <header>
+      <div class="logo" aria-hidden="true">
+        <img src="logo uninove.png" alt="Logo UNINOVE">
+      </div>
+      <div>
+        <h2 id="titulo">Dados do Aluno</h2>
+        <div class="meta small">Carteirinha digital - UNINOVE</div>
+      </div>
+    </header>
+
+    <table role="table" aria-label="Dados da carteirinha">
+      <tbody>
+        <tr class="sep">
+          <td class="label">Matrícula:</td>
+          <td style="text-transform:uppercase;">922745834</td>
+        </tr>
+        <tr class="sep">
+          <td class="label">Nome:</td>
+          <td style="text-transform:uppercase;">MARINA SENA NASCIMENTO</td>
+        </tr>
+        <tr class="sep">
+          <td class="label">RG:</td>
+          <td style="text-transform:uppercase;">54465120-0</td>
+        </tr>
+        <tr class="sep">
+          <td class="label">Nascimento:</td>
+          <td style="text-transform:uppercase;">02/10/2000</td>
+        </tr>
+        <tr class="sep">
+          <td class="label">Curso:</td>
+          <td style="text-transform:uppercase;">21797 - ODONTOLOGIA</td>
+        </tr>
+        <tr class="sep">
+          <td class="label">Unidade:</td>
+          <td style="text-transform:uppercase;">17454 - CAMPUS MEMORIAL AMÉRICA LATINA</td>
+        </tr>
+        <tr class="sep">
+          <td class="label">Carteirinha:</td>
+          <td class="status">Válida</td>
+        </tr>
+        <tr class="sep">
+          <td class="label">Validade:</td>
+          <td style="text-transform:uppercase;">12/2025</td>
+        </tr>
+        <tr>
+          <td colspan="2"><hr style="border:none;border-top:1px solid rgba(0,43,127,0.08);margin:12px 0;"></td>
+        </tr>
+        <tr>
+          <td class="small">Gerado em:</td>
+          <td class="small">25/06/2025</td>
+        </tr>
+      </tbody>
+    </table>
+  </div>
+</body>
+</html>
